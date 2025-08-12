@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1220;
+  --card: #0f172a;
+  --muted: #94a3b8;
+  --text: #e2e8f0;
+  --accent: #22d3ee;
+  --accent-2: #38bdf8;
+  --success: #22c55e;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  height: 100%;
+}
+
+.container {
+  @apply max-w-6xl mx-auto px-4;
+}
+
+.card {
+  @apply bg-slate-900/60 rounded-2xl shadow-xl p-6 border border-slate-800;
+}
+
+.btn {
+  @apply px-4 py-2 rounded-xl border border-slate-700 hover:border-slate-500 transition;
+}
+
+.btn-primary {
+  @apply btn bg-cyan-500/10 hover:bg-cyan-500/20;
+}
+
+.btn-danger {
+  @apply btn bg-red-500/10 hover:bg-red-500/20;
+}
+
+.btn-success {
+  @apply btn bg-green-500/10 hover:bg-green-500/20;
+}
+
+.input, select {
+  @apply bg-slate-900/60 border border-slate-700 rounded-xl px-3 py-2 outline-none focus:ring-2 focus:ring-cyan-400;
+}
+
+.table {
+  @apply w-full text-left border-separate border-spacing-y-2;
+}
+
+.table thead th {
+  @apply text-slate-300 font-semibold;
+}
+
+.table tbody tr {
+  @apply bg-slate-900/60 rounded-xl;
+}
+
+.badge {
+  @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-sm border border-slate-700;
+}
+
+.badge-paid { @apply text-green-400 border-green-700; }
+.badge-pending { @apply text-amber-400 border-amber-700; }
